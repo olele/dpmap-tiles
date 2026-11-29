@@ -1,0 +1,18 @@
+{
+  "countries": [
+    {
+      "id": "au",
+      "name": "Australia",
+      "source": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
+      "regions": [
+        {"id": "au-vic", "name": "Victoria", "box": [140.9, -39.3, 150.1, -33.9]},
+        {"id": "au-nsw", "name": "New South Wales and ACT", "box": [140.9, -37.6, 153.7, -28.1]},
+        {"id": "au-qld", "name": "Queensland", "box": [137.9, -29.3, 153.7, -9.1]},
+        {"id": "au-sa", "name": "South Australia", "box": [128.9, -38.2, 141.1, -25.9]},
+        {"id": "au-wa", "name": "Western Australia", "box": [112.8, -35.3, 129.1, -13.5]},
+        {"id": "au-tas", "name": "Tasmania", "box": [143.7, -43.8, 148.6, -39.4]},
+        {"id": "au-nt", "name": "Northern Territory", "box": [128.9, -26.1, 138.1, -10.8]}
+      ]
+    }
+  ]
+}
